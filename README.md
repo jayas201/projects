@@ -1,2 +1,1 @@
-• Analyzed manufacturing performance data to identify cost drivers and production inefficiencies using [Power BI/Excel/SQL].
-• Created interactive dashboards with KPIs, trend lines, and category-level breakdowns to support operational decision-making.
+This project was developed as part of my Agile Capstone to demonstrate practical application of Agile principles in a real-world scenario. The goal was to design and document the requirements using Agile Scrum methodology.
